@@ -2,8 +2,8 @@
 
 **App Name:** Traces  
 **Effective Date:** May 3, 2026  
-**Last Updated:** May 3, 2026  
-**Contact:** hamittirpan@gmail.com
+**Last Updated:** June 13, 2026  
+**Contact:** tracesapp.support@gmail.com
 
 ---
 
@@ -146,7 +146,7 @@ You agree to indemnify and hold harmless the developer from and against any clai
 
 ## 13. Third-Party Services
 
-The App relies exclusively on Apple's first-party frameworks (CloudKit, ARKit, CoreLocation, LocalAuthentication). We are not responsible for the availability, accuracy, or practices of Apple's services. Apple's own terms and privacy policy govern your use of those services.
+The App relies primarily on Apple's first-party frameworks (CloudKit, ARKit, CoreLocation, LocalAuthentication, StoreKit) and additionally uses Google Firebase (Analytics and Crashlytics) for usage analytics and crash reporting. We are not responsible for the availability, accuracy, or practices of these third-party services. Apple's and Google's own terms and privacy policies govern your use of their respective services. See our Privacy Policy for details on what data Firebase processes.
 
 ---
 
@@ -184,7 +184,7 @@ Any disputes arising from these Terms or your use of the App shall be subject to
 
 If you have any questions about these Terms:
 
-**Email:** hamittirpan@gmail.com  
+**Email:** tracesapp.support@gmail.com  
 **App:** Traces
 
 We aim to respond within 5 business days.
