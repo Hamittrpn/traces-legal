@@ -45,7 +45,12 @@ Traces is distributed through the Apple App Store. Your use of the App is also s
 - [Apple Media Services Terms and Conditions](https://www.apple.com/legal/internet-services/itunes/)
 - [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 
-In the event of a conflict between these Terms and Apple's terms, these Terms govern only with respect to Traces. Apple is not a party to these Terms and bears no responsibility for the App or its content.
+In the event of a conflict between these Terms and Apple's terms, these Terms govern only with respect to Traces. You acknowledge that:
+
+- These Terms are between you and the developer only, not with Apple. The developer — not Apple — is solely responsible for the App and its content.
+- Apple has no obligation to furnish any maintenance or support for the App.
+- Any product warranty, legal claim, or support request regarding the App is the developer's responsibility, not Apple's.
+- Apple and its subsidiaries are third-party beneficiaries of these Terms and, upon your acceptance, have the right to enforce these Terms against you.
 
 ---
 
@@ -172,7 +177,21 @@ Your continued use of the App after changes are posted constitutes your acceptan
 
 ---
 
-## 16. Governing Law
+## 16. Purchases and Premium Features
+
+Traces offers an optional premium upgrade that unlocks additional features. The following terms apply:
+
+- **One-time purchase:** Premium is a non-consumable in-app purchase. Once purchased, it unlocks premium features for the Apple ID used and can be restored on your other devices signed in with the same Apple ID.
+- **Payment:** All purchases are processed by Apple through the App Store. We never receive or store your payment card or billing information. The price is shown in the App before you buy and may vary by region and change over time for future purchases.
+- **Free features:** Core functionality is available without purchase, subject to any usage limits described in the App. Premium removes or expands those limits.
+- **Restore:** You can restore a previous purchase at any time from within the App using the same Apple ID.
+- **Refunds:** Refunds are handled solely by Apple under the App Store Terms. We cannot process refunds directly; refund requests should be made to Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+If the premium offering is ever changed to an auto-renewing subscription, the applicable terms (price, billing period, automatic renewal, and cancellation) will be clearly presented at the point of purchase and governed by Apple's standard subscription terms.
+
+---
+
+## 17. Governing Law
 
 These Terms are governed by and construed in accordance with the laws of the Republic of Turkey, without regard to its conflict of law provisions.
 
@@ -180,7 +199,7 @@ Any disputes arising from these Terms or your use of the App shall be subject to
 
 ---
 
-## 17. Contact
+## 18. Contact
 
 If you have any questions about these Terms:
 
